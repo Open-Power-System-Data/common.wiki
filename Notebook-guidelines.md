@@ -1,18 +1,16 @@
-# Guidelines for writing notebooks
-
 ## General guidelines
 
-Generally, follow the [PEP8 guidelines](https://www.python.org/dev/peps/pep-0008/)
+Generally, follow the [PEP8 guidelines](https://www.python.org/dev/peps/pep-0008/).
 
 Specific points to keep in mind (most of this is part of PEP8 already):
 
 * Limit line length to 80 characters when reasonably possible
-* For functions that are more than a few lines (i.e. not easily self-describing), add a docstring ([see this example](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings))
+* Generally, add a docstring to functions that describes what the function does, especially if the function is more than a few lines (i.e. not easily self-describing). See [this example of a short one-line docstring](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings) sufficient for simple functions.
 * Use `logging` module to give status updates from your code, rather than `print` (see example below)
 * Don't comment on obvious things, i.e. don't do this:
-    ```python
-    dataframe.plot()  # Plot the dataframe
-    ```
+```python
+dataframe.plot()  # Plot the dataframe
+```
 * Function and variable names should be all lowercase
 
 ## Examples and recipes
