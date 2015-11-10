@@ -4,6 +4,7 @@ Generally, follow the [PEP8 guidelines](https://www.python.org/dev/peps/pep-0008
 
 Specific points to keep in mind (most of this is part of PEP8 already):
 
+* Use the Calico document tools notebook plugin ([installation instructions](https://github.com/Open-Power-System-Data/common/wiki/Installing-notebook-extensions#installing-calico-document-tools)) to maintain consistent section numbering and an up-to-date table of contents at the beginning of each notebook
 * Limit line length to 80 characters when reasonably possible
 * Generally, add a docstring to functions that describes what the function does, especially if the function is more than a few lines (i.e. not easily self-describing). See [this example of a short one-line docstring](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings) sufficient for simple functions.
 * Use `logging` module to give status updates from your code, rather than `print` (see example below)
