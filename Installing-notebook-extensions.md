@@ -31,7 +31,7 @@ The Calico document tools provide functionality to generate a table of contents,
 Installation is straightforward. First, run the following code inside a notebook cell:
 
 ```python
-!ipython install-nbextension https://bitbucket.org/ipre/calico/downloads/calico-spell-check-1.0.zip
+!ipython install-nbextension https://bitbucket.org/ipre/calico/downloads/calico-document-tools-1.0.zip
 ```
 
 Then run the following code in another notebook cell:
