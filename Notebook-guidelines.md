@@ -83,3 +83,19 @@ Fingrid:
 
 conf = yaml.load(conf)
 ```
+
+### Getting filenames from `requests` downloads
+
+Useful when the filename isn't part of the URL but we want to preserve it anyway:
+
+```python
+import requests
+
+url = 'https://www.transnetbw.de/de/kennzahlen/erneuerbare-energien/windenergie?app=wind&activeTab=csv&selectMonatDownload=10&view=1&download=true'
+
+r = requests.get(url)
+
+# Here, file name is part of the ‘content-dispotision’ header from
+# which we simply extract it here
+filename = r.headers['content-disposition'].split('filename=')[-1]
+```
