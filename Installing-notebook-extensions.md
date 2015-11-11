@@ -2,6 +2,8 @@ Also see [ipython-contrib/IPython-notebook-extensions](https://github.com/ipytho
 
 ## Installing the Ipython-notebook-extensions package
 
+On Windows, install command-line git: https://git-scm.com/download/win
+
 ### With Anaconda
 
     $ git clone git@github.com:ipython-contrib/IPython-notebook-extensions.git
@@ -14,7 +16,7 @@ Also see [ipython-contrib/IPython-notebook-extensions](https://github.com/ipytho
 
     $ cd IPython-notebook-extensions
 
-    $ setup.py install 
+    $ python setup.py install 
 
 ### Activating individual extensions from within the package
 
