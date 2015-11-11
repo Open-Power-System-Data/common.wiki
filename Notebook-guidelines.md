@@ -38,18 +38,25 @@ You can set the logging level at the beginning of a notebook to only print messa
 
 ```python
 import logging
-logger = logging.getLogger()
+logger = logging.getLogger('notebook')
 logger.setLevel('INFO')
 ```
 
-Then log for example with ``logging.error('An error occurred')``.
+Then log for example with ``logger.error('An error occurred')``.
 
 To add a timestamp to each log entry, add the following after the initialization code above:
 
 ```python
+nb_root_logger = loggin.getLogger()
 formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s',
                               datefmt='%d %b %Y %H:%M:%S')
-logger.handlers[0].setFormatter(formatter)
+nb_root_logger.handlers[0].setFormatter(formatter)
+```
+
+By giving the logger a name ("notebook") and only setting the log level on that specific logger, logging output from other imported libraries is not displayed. In order to display all info-level logging output, not just that of the custom 'notebook' logger:
+
+```python
+nb_root_logger.setlevel('INFO')
 ```
 
 ### Complex configuration, e.g. long list of different URLs to download
