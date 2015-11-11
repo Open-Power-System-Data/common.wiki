@@ -47,7 +47,7 @@ Then log for example with ``logger.error('An error occurred')``.
 To add a timestamp to each log entry, add the following after the initialization code above:
 
 ```python
-nb_root_logger = loggin.getLogger()
+nb_root_logger = logging.getLogger()
 formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s',
                               datefmt='%d %b %Y %H:%M:%S')
 nb_root_logger.handlers[0].setFormatter(formatter)
