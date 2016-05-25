@@ -7,6 +7,8 @@ On Windows, install command-line git: https://git-scm.com/download/win
 ### With Anaconda
 
     $ git clone git@github.com:ipython-contrib/IPython-notebook-extensions.git
+    Alternative:
+    $ git clone https://github.com/ipython-contrib/IPython-notebook-extensions.git
 
     $ conda build IPython-notebook-extensions
 
