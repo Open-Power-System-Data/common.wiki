@@ -26,21 +26,15 @@ Launch the IPython notebook, and go to the `/nbextensions` URL. For example, if 
 
 Scroll down to the __Ruler__ extension and click on `Activate`. You can adjust the parameters, for example, set color to `#B3B3B3` to have a light grey line instead of the default red.
 
-## Installing Calico document tools
+## Installing document tool notebook extensions
 
-The Calico document tools provide functionality to generate a table of contents, to number all sections, and to move entire sections upwards or downwards inside the notebook. This makes dealing with larger notebooks substantially easier.
+[These extensions](https://github.com/Calysto/notebook-extensions) provide functionality to generate a table of contents, to number all sections, and to move entire sections upwards or downwards inside the notebook. This makes dealing with larger notebooks substantially easier.
 
-Installation is straightforward. First, run the following code inside a notebook cell:
+Installation is straightforward via the command line:
 
-```python
-!ipython install-nbextension https://bitbucket.org/ipre/calico/downloads/calico-document-tools-1.0.zip
 ```
+$ jupyter nbextension install https://github.com/Calysto/notebook-extensions/archive/master.zip
 
-Then run the following code in another notebook cell:
-
-```python
-%%javascript
-Jupyter.notebook.config.update({"load_extensions":{"calico-document-tools": true}})
+$ jupyter nbextension enable calico-document-tools
 ```
-
-After reloading the browser page, you should see additional toolbar buttons.
+After launching a new notebook server, you should now see additional toolbar buttons.
