@@ -15,10 +15,10 @@ If you have worked in the development branch instead of the master branch, you s
 
 ### Preparation
 * Several changes in script and/or files worth a new version (e.g. updated origional data, new features, etc.)
-* Note in the .json defining part in the script:
-** changes
-** date of version (e.g. 2016-06-07)
-** date in the link to the tagged version (https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb
+* Note in the .json defining part in the script:    
+    changes
+    date of version (e.g. 2016-06-07)
+    date in the link to the tagged version (https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb
 * Adapt in the main notebook the links to the other notebooks with the respective version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-07-11/download_and_process.ipynb)
 * Run script(s)
 * Check output files (csv, xlsx, json)
@@ -28,13 +28,13 @@ If you have worked in the development branch instead of the master branch, you s
 * Create folder with the name of the version (e.g. 2016-06-07)
 * Within this folder, create the folder: 'original_data'. Put the original data for exactly this version into the folder. (e.g. folders 'BNetzA' and 'Netztransparenz' with the respective zip, csv and excel files)
 * Add the output files (json/csv/xlsc/sqlite) directly into the verstion folder, e.g. for renewables datapackage:   
-- datapackage.json
-- renewable_capacity_germany_timeseries.csv   
-- renewable_power_plants_germany.csv    
-- renewable_power_plants_germany.sqlite   
-- renewable_power_plants_germany.xlsx   
-- validation_marker.csv  
-* Connect via FTP to OPSD data server (see Dropbox/Daten/FTPZugangsdaten.txt for Host/User/PW)
+  datapackage.json
+  renewable_capacity_germany_timeseries.csv   
+  renewable_power_plants_germany.csv    
+  renewable_power_plants_germany.sqlite   
+  renewable_power_plants_germany.xlsx   
+  validation_marker.csv  
+* Connect via FTP to OPSD data server (see Dropbox/Datenplattform/Daten/FTPZugangsdaten.txt for Host/User/PW)
 * Check if the new folder has the same structure as the folders of the older versions
 * Upload the folder with the version name (e.g. 2016-06-07)
 
