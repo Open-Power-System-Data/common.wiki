@@ -1,4 +1,3 @@
-# Uploading a new version of a datapackage:
 _(e.g. datapackage_renewable_power_plants)_
 
 ### Merging branch development with master _(optional)_
