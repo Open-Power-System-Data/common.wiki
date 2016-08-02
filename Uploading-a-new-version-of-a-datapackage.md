@@ -1,6 +1,6 @@
 _(e.g. datapackage_renewable_power_plants)_
 
-### Merging branch development with master _(optional)_
+### 0.Merging branch development with master _(optional)_
 If you have worked in the development branch instead of the master branch, you should first merge the development branch with the master branch before you upload a new version.
 * Add and commit all changes you want to keep in the development branch and push it to the remote repository (github)  
 > git add 'filename'  
@@ -12,18 +12,19 @@ If you have worked in the development branch instead of the master branch, you s
 > git checkout master  
 > git merge development (there won't be any conflicts now)  
 
-### Preparation
+### 1.Preparation
 * Several changes in script and/or files worth a new version (e.g. updated original data, new features, etc.)
 * Note in the .json defining part in the script:    
     changes  
     date of version (e.g. 2016-06-07)  
     date in the link to the tagged version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb)  
 * Adapt in the main notebook the links to the other notebooks with the respective version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-07-11/download_and_process.ipynb)
+* Check if the requirements.yml / requirements.txt is still up to date and includes all but just the  packages required for the scripts in the datapackage
 * Run script(s)
 * Check output files (csv, xlsx, json)
 * Clear output in script
 
-### Upload files
+### 2.Upload files
 * Create folder with the name of the version (e.g. 2016-06-07)
 * Within this folder, create the folder: 'original_data'. Put the original data for exactly this version into the folder. (e.g. folders 'BNetzA' and 'Netztransparenz' with the respective zip, csv and excel files)
 * Add the output files (json/csv/xlsc/sqlite) directly into the verstion folder, e.g. for renewables datapackage:   
@@ -37,7 +38,7 @@ If you have worked in the development branch instead of the master branch, you s
 * Check if the new folder has the same structure as the folders of the older versions
 * Upload the folder with the version name (e.g. 2016-06-07)
 
-### Update scripts on github and create a version tag
+### 3.Update scripts on github and create a version tag
 * Either delete output folder / original_data / sqlite-file etc. or add all the files that should not be included in the git version control in the file .gitignore
 * Go into the git-folder (e.g. < cd Documents/opsd/datapackage_renewable_power_plants)
 * Push branch master in remote repository (github)  
