@@ -13,11 +13,11 @@ If you have worked in the development branch instead of the master branch, you s
 > git merge development (there won't be any conflicts now)  
 
 ### Preparation
-* Several changes in script and/or files worth a new version (e.g. updated origional data, new features, etc.)
+* Several changes in script and/or files worth a new version (e.g. updated original data, new features, etc.)
 * Note in the .json defining part in the script:    
-    changes
-    date of version (e.g. 2016-06-07)
-    date in the link to the tagged version (https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb
+    changes  
+    date of version (e.g. 2016-06-07)  
+    date in the link to the tagged version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb)  
 * Adapt in the main notebook the links to the other notebooks with the respective version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-07-11/download_and_process.ipynb)
 * Run script(s)
 * Check output files (csv, xlsx, json)
