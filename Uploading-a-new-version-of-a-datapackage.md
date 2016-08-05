@@ -19,6 +19,7 @@ If you have worked in the development branch instead of the master branch, you s
     date of version (e.g. 2016-06-07)  
     date in the link to the tagged version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb)  
 * Adapt in the main notebook the links to the other notebooks with the respective version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-07-11/download_and_process.ipynb)
+* If there is the option to download original data from the original data folder of the OPSD site, change adapt the version in the code (e.g. http://data.open-power-system-data.org/datapackage_renewables/2016-07-11/original_data
 * Check if the requirements.yml / requirements.txt is still up to date and includes all but just the  packages required for the scripts in the datapackage
 * Run script(s)
 * Check output files (csv, xlsx, json)
