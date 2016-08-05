@@ -48,3 +48,4 @@ If you have worked in the development branch instead of the master branch, you s
 > git tag -a 2016-07-11 -m "2016-07-11" (create tag locally)  
 > git push origin 2016-07-11 (push the tag to the remote repository)
 * Check on github if on the master branch there is the actual code and if the tag works correctly (On the left, where you can find the branches, you can also find the tags)
+* Change the links in the main notebook again, so that someone looking on the main on github is always linked to the most updated version.
