@@ -34,6 +34,8 @@ Pandas provides a large number of vectorized (=fast) string methods via `str`, s
 
 ### Using the `logging` module
 
+WARNING: The logging module does not work with ipykernel  4.3.0 and 4.3.1. you can downgrade to version 4.2.2. : conda install ipykernel=4.2.2
+
 You can set the logging level at the beginning of a notebook to only print messages that are at that level or higher:
 
 ```python
