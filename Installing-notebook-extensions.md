@@ -20,6 +20,8 @@ On Windows, install command-line git: https://git-scm.com/download/win
 
 ### Activating individual extensions from within the package
 
+First, install the Jupyter Nbextensions Configurator (see `https://github.com/Jupyter-contrib/jupyter_nbextensions_configurator`).
+
 Launch the IPython notebook, and go to the `/nbextensions` URL. For example, if your notebook server is at `http://localhost:8888/tree`, go to `http://localhost:8888/nbextensions`.
 
 #### Display a vertical ruler in notebook cells
