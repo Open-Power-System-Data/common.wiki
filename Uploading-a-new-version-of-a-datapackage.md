@@ -27,7 +27,7 @@ If you have worked in the development branch instead of the master branch, you s
 ### 2. Upload files
 * Create folder with the name of the version (e.g. 2016-06-07)
 * Within this folder, create the folder: 'original_data'. Put the original data for exactly this version into the folder. (e.g. folders 'BNetzA' and 'Netztransparenz' with the respective zip, csv and excel files)
-* Add the output files (json/csv/xlsc/sqlite) directly into the verstion folder, e.g. for renewables datapackage:   
+* Add the output files (json/csv/xlsc/sqlite) directly into the version folder, e.g. for renewables datapackage:   
   datapackage.json
   renewable_capacity_germany_timeseries.csv   
   renewable_power_plants_germany.csv    
