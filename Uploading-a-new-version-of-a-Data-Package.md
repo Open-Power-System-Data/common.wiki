@@ -19,7 +19,7 @@ If you have worked in the development branch instead of the master branch, you s
     date of version (e.g. 2016-06-07)  
     date in the link to the tagged version (e.g. https://github.com/Open-Power-System-Data/datapackage_renewable_power_plants/blob/2016-06-07/main.ipynb)  
 * If there is the option to download original data from the original data folder of the OPSD site, change adapt the version in the code (e.g. http://data.open-power-system-data.org/datapackage_renewables/2016-07-11/original_data
-* Check if the requirements.yml / requirements.txt is still up to date and includes all but just the  packages required for the scripts in the datapackage
+* Check if the requirements.yml is still up to date and includes all but just the  packages required for the scripts in the Data Package
 * Run script(s)
 * Check output files (csv, xlsx, json)
 * Clear output in script
@@ -27,7 +27,7 @@ If you have worked in the development branch instead of the master branch, you s
 ### 2. Upload files
 * Create folder with the name of the version (e.g. 2016-06-07)
 * Within this folder, create the folder: 'original_data'. Put the original data for exactly this version into the folder. (e.g. folders 'BNetzA' and 'Netztransparenz' with the respective zip, csv and excel files)
-* Add the output files (json/csv/xlsc/sqlite) directly into the version folder, e.g. for renewables datapackage:   
+* Add the output files (json/csv/xlsc/sqlite) directly into the version folder, e.g. for renewables Data Package:   
   datapackage.json
   renewable_capacity_germany_timeseries.csv   
   renewable_power_plants_germany.csv    
