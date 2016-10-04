@@ -1,15 +1,14 @@
 ## Software requirements / installation
-* Install [Anaconda](http://continuum.io/downloads) (choose Python 3.x). Anaconda is a Python-distribution that includes  packages required for scientif work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in opsd to run and explain the scripts.
+* Install [Anaconda](http://continuum.io/downloads) (choose Python 3.x). Anaconda is a standard Python-distribution that includes  packages required for scientific work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in OPSD to run and document the scripts.
 
 ## Retrieve the scripts
+### Option 1
 * On the [OPSD-site on github](https://github.com/Open-Power-System-Data) you can choose the datapackage you are interested in. Click on it.
-* Then you can see all files contained in the script. Click on the green button on the right to download all files to your computer.
-
-Two possibilities:
-
-(1) You can download the package as as a zip. Then you just have one version on your computer. 
+* Then you can see all files contained in the data package. Click on the green button on the top right ("Clown or download") to download all files to your computer.
+* You can download the package as as a ZIP file. Then you just have the latest version on your computer. 
    
-(2) You can also use git for retrieving the code, which is recommended if you want to retrieve updated versions easily.
+### Option 2
+You can also use git for retrieving older versions of data packages which is recommended if you want to retrieve updated versions easily.
 * Install the version control software [Git](https://git-scm.com/download)
 * Register a free account on [GitHub](https://github.com/), which hosts collaborative open source projects
 * Generate a [SSH-key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for authentication on GitHub.
@@ -18,10 +17,11 @@ Two possibilities:
 `> cd <Folder where you want to create it>`  (go into folder where repository should be)    
 `> git clone <name repository>` (insert SSH key you can find when clicking on the green "download or clone" button on github. (e.g [git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git](git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git))     
 `> cd <name repository>` (go into the repository you have just cloned)
-* Most important git commands are summarized in this [git cheat sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Install required additional Python packages
-* _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places, by creating virtual Python environments for them.      
+* _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places by creating virtual Python environments for them.
+   
 `> conda create -n OPSD python=3.5 jupyter pandas`     
 creates the virtual environment OPSD with the python version 3.5, the packages jupyter and pandas. It can be activated by     
 `> source activate OPSD`     
