@@ -1,5 +1,5 @@
 ## Software requirements / installation
-* Install [Anaconda](http://continuum.io/downloads). Anaconda is a Python-distribution that includes  packages required for scientif work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in opsd to run and explain the scripts.
+* Install [Anaconda](http://continuum.io/downloads) (choose Python 3.x). Anaconda is a Python-distribution that includes  packages required for scientif work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in opsd to run and explain the scripts.
 
 ## Retrieve the scripts
 * On the [OPSD-site on github](https://github.com/Open-Power-System-Data) you can choose the datapackage you are interested in. Click on it.
