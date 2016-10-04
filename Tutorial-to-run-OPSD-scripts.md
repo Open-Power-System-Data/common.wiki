@@ -1,5 +1,6 @@
 ## Software requirements / installation
 * Install [Anaconda](http://continuum.io/downloads) (choose Python 3.x). Anaconda is a standard Python-distribution that includes  packages required for scientific work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in OPSD to run and document the scripts.
+* [This](http://jupyter-notebook-beginner-guide.readthedocs.org/en/latest/index.html) Beginners Guide is a brief step-by-step tutorial on installing and running Jupyter (IPython) notebooks for new users who have no familiarity with python.
 
 ## Retrieve the scripts
 ### Option 1
@@ -27,21 +28,20 @@ creates the virtual environment OPSD with the python version 3.5, the packages j
 `> source activate OPSD`     
 and closed by      
 `> source deactivate OPSD`
-* Each Data Package has a file called requirements.yml which list all packages and their version required for the scripts in the respective Data Package. To install these run in your terminal          
+* Each Data Package has a file called requirements.yml which lists all packages and their versions required for the scripts in the respective Data Package. To install these run in your terminal
 `> conda install requirements.yml`
 
 ## Open Notebook
 There are two possible ways to access it:     
-(1) by command line / terminal
-* You can find it in windows by by searching "cmd" and open "cmd.exe", linux users probably know where they can find the terminal
-* Tpye `< jupyter notebook`
-* Press Enter. If it does not work, try `< ipython notebook`   
-
-(2) Without command line / terminal
+### (1) by command line / terminal
+* You can find it in Windows by by searching "cmd" and open "cmd.exe", linux users probably know where they can find the terminal
+* Type `< jupyter notebook` Press Enter.
+* (If it does not work, try `< ipython notebook`)
+### (2) Without command line / terminal
 * Go to the Anaconda-folder in the start menu and click on the IPython Notebook Link.
 
 No matter which access path you use this should happen:
-* A new window in your web browser opens and shows the Notebook Dashboard. Firefox works best
+* A new window in your web browser opens and shows the Notebook Dashboard. Firefox works best, Internet Explorer does not work (well).
 * Now you can choose the first notebook of the Data Package
 * It is recommended to start with the main.ipynb notebook because it explains the structure and aim of the scripts in the respective Data Package.
 
@@ -49,7 +49,7 @@ If this explanation for Jupyter Notebooks was too short, maybe this [Jupyter Not
 
 ## Work and Play with the Notebook
 * Start with main.ipynb, which can be found in each Data Package and explains the Data Package and scripts
-* If there is a lot of rather boring stuff for downloading, this is outsourced in a extra python-scripts, which you also have on your computer but which is automatically run by the notebooks where necessary, so you only have to see long urls if you want to. Code directly working on the original data like verification, processing, corrections is in the notebooks.
+* If there is a lot of rather boring stuff (e.g. for downloading routines), this is sometimes outsourced in extra python scripts which you also have on your computer in the data packages. They are automatically run by the notebooks where necessary. Code directly working with the original data like verification, processing, corrections is in the notebooks.
 * Generally, the script starts with downloading, continues with reading, processing and some also have graphs to illustrate data.
 * Downloaded files will be put in the _input/original_data_ folder on your computer
 * If you run the scripts again, these already downloaded files will be used
@@ -62,8 +62,8 @@ or
 * Closing only the tabs/browser does not shut down the kernel
 
 ## Trouble shooting
-* Creating new Notebook: Creating Notebook Failed [...] Errno 13: 
-Link to open IPython Notebook in Anaconda folder in start menu has to be copied to the folder with the notebook files (.ipynb)
+* Creating new Notebook: _Creating Notebook Failed [...] Errno 13_ 
+The link to open IPython Notebook (see the Anaconda folder in start menu) has to be copied to the folder that contains the notebook files (.ipynb).
 
 ## Versioning of Data Package
 * Versions of the Data Packages is organized by tags which are named with the date of the version. We do not use version names but version dates
