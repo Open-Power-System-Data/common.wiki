@@ -34,6 +34,7 @@ There are two possible ways to access it:
 * You can find it in Windows by by searching "cmd" and open "cmd.exe", linux users probably know where they can find the terminal
 * Type `< jupyter notebook` Press Enter.
 * (If it does not work, try `< ipython notebook`)
+
 ### (2) Without command line / terminal
 * Go to the Anaconda-folder in the start menu and click on the IPython Notebook Link.
 
