@@ -21,11 +21,11 @@ You can also use git for retrieving older versions of data packages which is rec
 * The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Install required additional Python packages
-* _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places by creating virtual Python environments for them.
+> _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places by creating virtual Python environments for them.
    
-    * `> conda create -n OPSD python=3.5 jupyter pandas` creates the virtual environment OPSD with the python version 3.5, the packages jupyter and pandas.
-    *  It can be activated by `> source activate OPSD`     
-    * and closed by `> source deactivate OPSD`
+* `> conda create -n OPSD python=3.5 jupyter pandas` creates the virtual environment OPSD with the python version 3.5, the packages jupyter and pandas.
+*  It can be activated by `> source activate OPSD`     
+* and closed by `> source deactivate OPSD`
 * Each Data Package has a file called requirements.yml which lists all packages and their versions required for the scripts in the respective Data Package. To install these run in your terminal `> conda install requirements.yml`
 
 ## Open Notebook
