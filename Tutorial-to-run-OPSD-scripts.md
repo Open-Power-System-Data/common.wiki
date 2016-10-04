@@ -15,9 +15,9 @@ You can also use git for retrieving older versions of data packages which is rec
 * Generate a [SSH-key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for authentication on GitHub.
 * Log into GitHub with your account and [add the SSH-key in your profile](https://github.com/settings/keys)
 * Clone repository from GitHub by typing in your terminal    
-    * `> cd <Folder where you want to create it>`  (go into folder where repository should be)    
-    * `> git clone <name repository>` (insert SSH key you can find when clicking on the green "download or clone" button on github. (e.g [git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git](git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git))     
-    * `> cd <name repository>` (go into the repository you have just cloned)
+    # `> cd <Folder where you want to create it>`  (go into folder where repository should be)    
+    # `> git clone <name repository>` (insert SSH key you can find when clicking on the green "download or clone" button on github. (e.g [git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git](git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git))     
+    # `> cd <name repository>` (go into the repository you have just cloned)
 * The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Install required additional Python packages
