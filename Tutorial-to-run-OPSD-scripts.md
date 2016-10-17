@@ -15,25 +15,25 @@ You can also use git for retrieving older versions of data packages which is rec
 * Generate a [SSH-key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for authentication on GitHub.
 * Log into GitHub with your account and [add the SSH-key in your profile](https://github.com/settings/keys)
 * Clone repository from GitHub by typing in your terminal    
-    * `> cd <Folder where you want to create it>`  (go into folder where repository should be)    
-    * `> git clone <name repository>` (insert SSH key you can find when clicking on the green "download or clone" button on github. (e.g [git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git](git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git))     
-    * `> cd <name repository>` (go into the repository you have just cloned)
+    * `$ cd <Folder where you want to create it>`  (go into folder where repository should be)    
+    * `$ git clone <name repository>` (insert SSH key you can find when clicking on the green "download or clone" button on github. (e.g [git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git](git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git))     
+    * `$ cd <name_of_repository>` (go into the repository you have just cloned)
 * The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Install required additional Python packages
 > _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places by creating virtual Python environments for them.
    
-* `> conda create -n OPSD python=3.5 jupyter pandas` creates the virtual environment OPSD with the python version 3.5, the packages jupyter and pandas.
-*  It can be activated by `> source activate OPSD`     
-* and closed by `> source deactivate OPSD`
-* Each Data Package has a file called requirements.yml which lists all packages and their versions required for the scripts in the respective Data Package. To install these run in your terminal `> conda install --file requirements.yml`
+* `$ conda create -n OPSD python=3.5 jupyter pandas` creates the virtual environment OPSD with the python version 3.5, the packages jupyter and pandas.
+*  It can be activated by `$ source activate OPSD`     
+* and closed by `$ source deactivate OPSD`
+* Each Data Package has a file called requirements.yml which lists all packages and their versions required for the scripts in the respective Data Package. To install these run in your terminal `$ conda install --file requirements.yml`
 
 ## Open Notebook
 There are two possible ways to access it:     
 ### (1) by command line / terminal
 * You can find it in Windows by by searching "cmd" and open "cmd.exe", linux users probably know where they can find the terminal
-* Type `< jupyter notebook` Press Enter.
-* (If it does not work, try `< ipython notebook`)
+* Type `$ jupyter notebook` Press Enter.
+* (If it does not work, try `$ ipython notebook`)
 
 ### (2) Without command line / terminal
 * Go to the Anaconda-folder in the start menu and click on the IPython Notebook Link.
