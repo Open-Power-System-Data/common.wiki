@@ -23,10 +23,10 @@ You can also use git for retrieving older versions of data packages which is rec
 ## Install required additional Python packages
 > _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places by creating virtual Python environments for them.
    
-* `$ conda create -n OPSD python=3.5 jupyter pandas` creates the virtual environment OPSD with the python version 3.5, the packages jupyter and pandas.
-*  It can be activated by `$ source activate OPSD`     
-* and deactivated by `$ source deactivate OPSD`
-* Each Data Package has a file called `requirements.yml` which lists all packages and their versions required for the scripts in the respective Data Package. To install these run in your terminal `$ conda install --file requirements.yml`
+* Each Data Package has a file called `requirements.yml` which lists all packages and their versions required for the scripts in the respective Data Package. To install these and to create a corresponding virtual environment, run in your terminal `$ conda env create --file requirements.yml`
+* The name of the virtual enviroment (`env_name` afterwards) is specific for each Data Package and will be displayed after successful installation. Moreover, the name is defined in the `requirements.yml` 
+* The virtual environment can be activated by `$ source activate env_name`     
+* and deactivated by `$ source deactivate env_name`
 
 ## Open Notebook
 There are two possible ways to access it:     
