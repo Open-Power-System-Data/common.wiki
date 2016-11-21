@@ -1,5 +1,5 @@
 ## Software requirements / installation
-* Install [Anaconda](http://continuum.io/downloads) (choose Python 3.x). Anaconda is a standard Python-distribution that includes  packages required for scientific work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in OPSD to run and document the scripts.
+* Install [Anaconda](http://continuum.io/downloads) (choose Python 3.x). Anaconda is a standard Python distribution that includes  packages required for scientific work with Python. It also includes Jupyter Notebook (formerly known as IPython Notebook) which is used in OPSD to run and document the scripts.
 * [This](http://jupyter-notebook-beginner-guide.readthedocs.org/en/latest/index.html) Beginners Guide is a brief step-by-step tutorial on installing and running Jupyter (IPython) notebooks for new users who have no familiarity with python.
 
 ## Retrieve the scripts
@@ -20,13 +20,14 @@ You can also use git for retrieving older versions of data packages which is rec
     * `$ cd <name_of_repository>` (go into the repository you have just cloned)
 * The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
-## Install required additional Python packages
-> _Optional:_ [Create a virtual environment](https://packaging.python.org/installing/#creating-virtual-environments). A Virtual Environment is a tool to keep the dependencies required by different projects in separate places by creating virtual Python environments for them.
+## Install required Python packages
+
+> Our recommended approach is to create a separate conda environment for each data package. Using separate conda environments is a way to keep dependencies required by different projects separate from each other, making it easy, for example, for different projects to use different versions of a package like ``pandas``.
    
-* Each Data Package has a file called `requirements.yml` which lists all packages and their versions required for the scripts in the respective Data Package. To install these and to create a corresponding virtual environment, run in your terminal `$ conda env create --file requirements.yml`
-* The name of the virtual enviroment (`env_name` afterwards) is specific for each Data Package and will be displayed after successful installation. Moreover, the name is defined in the `requirements.yml` 
-* The virtual environment can be activated by `$ source activate env_name`     
-* and deactivated by `$ source deactivate env_name`
+* Each Data Package has a file called `requirements.yml` which lists all packages and their versions required for the scripts in the respective Data Package. To install these and to create a corresponding conda environment, run in your terminal `$ conda env create --file requirements.yml`
+* The name of the  environment (called `env_name` below) is specific to each Data Package and will be displayed after successful installation. That name is defined in the `requirements.yml` 
+* The environment can be activated by `$ source activate env_name`     
+* Deactivate the environment by `$ source deactivate env_name`
 
 ## Open Notebook
 There are two possible ways to access it:     
