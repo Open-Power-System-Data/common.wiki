@@ -140,13 +140,14 @@ Based on Reindl et al. (1990) and Sondergaard (2013) we use the following two pa
 * SWGDN = Surface (ground-level) incident shortwave flux (Global Horizontal Irradiance, GHI)
 * SWTDN = Total horizontal radiation at top of the atmosphere (TOA)
 
-### Solar Altitude Angle \alpha
-sin(\alpha) = \sin(L) \times \sin(\delta) \times \cos(L) \times \cos(h)
-where
-* L: Latitude in degree (positive means northern hemisphere)
-* \delta: declination with \delta = 23.45 degrees \times \sin[\frac{360 degrees}{365} \times (284-N)]
-** where N is the Day Number (January 1st = 0, January 2nd = 2)
-* h: the hour angle h = (AST - 12 hours) \times 15 degrees/minute
-** where AST = apparent solar time AST = LST + ET + 4 minutes/degree \times (SL-LL)
-*** with LST = Local Standard Time
-*** with ET = Equation of time (in minutes!) ET = 9.87 \times \sin[2 \times (N-81) \times \frac{4 \pi}{364}] - 7.83 \times \cos[(N-81) \times \frac{2 \pi}{364}] - 1.5 \times \sin[(N-81) \times \frac{2 \pi}{364}]
+### Step 1: Solar Altitude Angle
+[Image - to be uploaded]
+
+### Step 2: Clearness Index k
+[Image - to be uploaded]
+
+### Step 3: Share of Indirect Radiation
+[Image - to be uploaded]
+
+### Step 4: Direct & Indirect Radiation
+[Image - to be uploaded]
