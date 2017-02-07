@@ -121,3 +121,32 @@ There is a host of programs and tools with build-in OPeNDAP-libraries to obtain,
 Instead we choose to provide "only" a **documented methodological script** (as a kind of tutorial) that allows to download and filter specific datasets, parameters, geographical areas and timeframes and export them in an easily readable format like CSV. The following method describes one way to automatically obtain the desired weather data from the MERRA-2 database and aims to simplify resp. unify the above mentioned manual methods in a single script. The use of MERRA-2 is only exemplary - through the use of the OPenDAP interface it can be adapted to other datasets using the same protocol.
 
 The script is tailored to the needs of energy system modellers that a) do not want to downlad and haggle with the original MERRA-2 data manually, and those who on the other side b) do not just want to take over ready-made feed-ins calculated by tools like [renewables.ninja](https://www.renewables.ninja/) but rather want to use their own feed-in tools with processed weather data.
+
+# Solar Radiation
+Unfortunately, the MERRA-2 dataset does not offer variables for the direct and indirect radiation, which is necessary for the calculation of the PV-feed in. Thus we have to apply a method to calculate the direct and indirect radiation from the given parameters in MERRA-2.
+
+## Methods to divide global into (in)direct radiation
+There are different approaches to the division of global radiation. A 2010 [Master Thesis](csold.unibe.ch/students/theses/msc/34.pdf) by F. Lanini (University of Bern) gives a good overview and evaluation of different decomposition models (p. 32 ff.) Most methods applied in models are based on the method by Reindl et al. (D.T. Reindl, W.A. Beckman, and J.A. Duffie. Diffuse fraction correlations. _Solar Energy_, 45(1):1 – 7, 1990.) The method we use for OPSD is implemented in a Renewable Energy Atlas by Anders. A. Sondergaard (within the Project "Optimization of the future power systems’ main RE sources – wind and sun" at Aarhus University in 2013).
+
+Other ressources/studies discussing the topic:
+* Boland, Ridley, Brown (2007): Models of diffuse solar radiation (http://dx.doi.org/10.1016/j.renene.2007.04.012)
+* Helbig (2009): Application of the radiosity approach to the radiation balance in complex terrain (dx.doi.org/10.5167/uzh-30798)
+* Ridley, Boland, Lauret (2009): Modelling of diffuse solar fraction with multiple predictors (http://dx.doi.org/10.1016/j.renene.2009.07.018)
+* Lauret, Boland, Ridley (2012): Bayesian statistical analysis applied to solar radiation modelling (        http://dx.doi.org/10.1016/j.renene.2012.01.049)
+* Pfenninger, Staffell (2016): Long-term patterns of European PV output using 30 years of validated hourly reanalysis and satellite data (http://dx.doi.org/10.1016/j.energy.2016.08.060)
+
+## Applied method
+Based on Reindl et al. (1990) and Sondergaard (2013) we use the following two parameters available from the MERRA-2 dataset:
+* SWGDN = Surface (ground-level) incident shortwave flux (Global Horizontal Irradiance, GHI)
+* SWTDN = Total horizontal radiation at top of the atmosphere (TOA)
+
+### Solar Altitude Angle \alpha
+sin(\alpha) = \sin(L) \times \sin(\delta) \times \cos(L) \times \cos(h)
+where
+* L: Latitude in degree (positive means northern hemisphere)
+* \delta: declination with \delta = 23.45 degrees \times \sin[\frac{360 degrees}{365} \times (284-N)]
+** where N is the Day Number (January 1st = 0, January 2nd = 2)
+* h: the hour angle h = (AST - 12 hours) \times 15 degrees/minute
+** where AST = apparent solar time AST = LST + ET + 4 minutes/degree \times (SL-LL)
+*** with LST = Local Standard Time
+*** with ET = Equation of time (in minutes!) ET = 9.87 \times \sin[2 \times (N-81) \times \frac{4 \pi}{364}] - 7.83 \times \cos[(N-81) \times \frac{2 \pi}{364}] - 1.5 \times \sin[(N-81) \times \frac{2 \pi}{364}]
