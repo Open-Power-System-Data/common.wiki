@@ -126,22 +126,28 @@ The script is tailored to the needs of energy system modellers that a) do not wa
 Unfortunately, the MERRA-2 dataset does not offer variables for the direct and indirect radiation, which is necessary for the calculation of the PV-feed in. Thus we have to apply a method to calculate the direct and indirect radiation from the given parameters in MERRA-2.
 
 ## Methods to divide global into (in)direct radiation
-There are different approaches to the division of global radiation. A 2010 [Master Thesis](csold.unibe.ch/students/theses/msc/34.pdf) by F. Lanini (University of Bern) gives a good overview and evaluation of different decomposition models (p. 32 ff.) Most methods applied in models are based on the method by Reindl et al. (D.T. Reindl, W.A. Beckman, and J.A. Duffie. Diffuse fraction correlations. _Solar Energy_, 45(1):1 – 7, 1990.) The method we use for OPSD is implemented in a Renewable Energy Atlas by Anders. A. Sondergaard (within the Project "Optimization of the future power systems’ main RE sources – wind and sun" at Aarhus University in 2013).
+There are different approaches to the division of global radiation. A 2010 [Master Thesis](csold.unibe.ch/students/theses/msc/34.pdf) by F. Lanini (University of Bern) gives a good overview and evaluation of different decomposition models (p. 32 ff.) Most methods applied in models are based on the method by Reindl et al. (D.T. Reindl, W.A. Beckman, and J.A. Duffie. Diffuse fraction correlations. _Solar Energy_, 45(1):1 – 7, 1990.) The method we use for OPSD is implemented in a Renewable Energy Atlas by Anders. A. Sondergaard (within the Project "Optimization of the future power systems’ main RE sources – wind and sun" at Aarhus University in 2013) and documented below.
 
 Other ressources/studies discussing the topic:
 * Boland, Ridley, Brown (2007): Models of diffuse solar radiation (http://dx.doi.org/10.1016/j.renene.2007.04.012)
-* Helbig (2009): Application of the radiosity approach to the radiation balance in complex terrain (dx.doi.org/10.5167/uzh-30798)
+* Helbig (2009): Application of the radiosity approach to the radiation balance in complex terrain (ttp://dx.doi.org/10.5167/uzh-30798)
 * Ridley, Boland, Lauret (2009): Modelling of diffuse solar fraction with multiple predictors (http://dx.doi.org/10.1016/j.renene.2009.07.018)
-* Lauret, Boland, Ridley (2012): Bayesian statistical analysis applied to solar radiation modelling (        http://dx.doi.org/10.1016/j.renene.2012.01.049)
+* Lauret, Boland, Ridley (2012): Bayesian statistical analysis applied to solar radiation modelling (http://dx.doi.org/10.1016/j.renene.2012.01.049)
 * Pfenninger, Staffell (2016): Long-term patterns of European PV output using 30 years of validated hourly reanalysis and satellite data (http://dx.doi.org/10.1016/j.energy.2016.08.060)
 
-## Applied method
+## Documentation of applied method
 Based on Reindl et al. (1990) and Sondergaard (2013) we use the following two parameters available from the MERRA-2 dataset:
 * SWGDN = Surface (ground-level) incident shortwave flux (Global Horizontal Irradiance, GHI)
 * SWTDN = Total horizontal radiation at top of the atmosphere (TOA)
+(Please be aware that one of the method's disadvantages is the poor accuracy at low solar angles.)
 
 ### Step 1: Solar Altitude Angle
-[Image - to be uploaded]
+\begin{align}
+\dot{x} & = \sigma(y-x) \\
+\dot{y} & = \rho x - y - xz \\
+\dot{z} & = -\beta z + xy
+\end{align} 
+
 
 ### Step 2: Clearness Index k
 [Image - to be uploaded]
