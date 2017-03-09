@@ -38,16 +38,16 @@ If you have worked in the development branch instead of the master branch, you s
 * Connect via FTP to OPSD data server (see Dropbox/Datenplattform/Daten/FTPZugangsdaten.txt for Host/User/PW)
 * Check if the new folder has the same structure as the folders of the older versions
 * Upload the folder with the version name (e.g. 2016-06-07)
-* Create zip-folder for this version on the page http://data.open-power-system-data.org/index.php?zipCreator
-* If changes made to the data constitute a change in the data availability, create an updated copy of http://data.open-power-system-data.org/availabilities.json and send it to Jonathan.
+* [Create zip-folder for this version on the page](http://data.open-power-system-data.org/index.php?zipCreator)
+* If changes made to the data constitute a change in the data availability, create an updated copy of [availabilities.json](http://data.open-power-system-data.org/availabilities.json) and send it to Jonathan.
 
 ### 3. Update scripts on github and create a version tag
 * Either delete output folder / original_data / sqlite-file etc. or add all the files that should not be included in the git version control in the file .gitignore
-* Go into the git-folder (e.g. < cd Documents/opsd/datapackage_renewable_power_plants)
+* Go into the git-folder (e.g. `< cd Documents/opsd/datapackage_renewable_power_plants`)
 * Push branch master in remote repository (GitHub)  
-> git checkout master (to make sure you are on the master branch)  
-> git push origin master (push to the remote repository)  
+`> git checkout master` (to make sure you are on the master branch)  
+`> git push origin master` (push to the remote repository)  
 * create a tag with the respective version name, e.g. 2016-06-07  
-> git tag -a 2016-07-11 -m "2016-07-11" (create tag locally)  
-> git push origin 2016-07-11 (push the tag to the remote repository)
+`> git tag -a 2016-07-11 -m "2016-07-11"` (create tag locally)  
+`> git push origin 2016-07-11` (push the tag to the remote repository)
 * Check on GitHub if on the master branch there is the actual code and if the tag works correctly (On the left, where you can find the branches, you can also find the tags)
