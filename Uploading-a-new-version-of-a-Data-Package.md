@@ -39,6 +39,7 @@ If you have worked in the development branch instead of the master branch, you s
 * Check if the new folder has the same structure as the folders of the older versions
 * Upload the folder with the version name (e.g. 2016-06-07)
 * Create zip-folder for this version on the page http://data.open-power-system-data.org/index.php?zipCreator
+* If changes made to the data constitute a change in the data availability, create an updated copy of http://data.open-power-system-data.org/availabilities.json and send it to Jonathan.
 
 ### 3. Update scripts on github and create a version tag
 * Either delete output folder / original_data / sqlite-file etc. or add all the files that should not be included in the git version control in the file .gitignore
