@@ -6,17 +6,17 @@ On Windows, install command-line git: https://git-scm.com/download/win
 
 ### With Anaconda
 
-    $ git clone https://github.com/ipython-contrib/IPython-notebook-extensions.git
+    git clone https://github.com/ipython-contrib/IPython-notebook-extensions.git
 
-    $ conda build IPython-notebook-extensions
+    conda build IPython-notebook-extensions
 
 ### Without Anaconda
 
-    $ git clone https://github.com/ipython-contrib/IPython-notebook-extensions.git
+    git clone https://github.com/ipython-contrib/IPython-notebook-extensions.git
 
-    $ cd IPython-notebook-extensions
+    cd IPython-notebook-extensions
 
-    $ python setup.py install 
+    python setup.py install 
 
 ### Activating individual extensions from within the package
 
@@ -35,8 +35,8 @@ Scroll down to the __Ruler__ extension and click on `Activate`. You can adjust t
 Installation is straightforward via the command line:
 
 ```
-$ jupyter nbextension install https://github.com/Calysto/notebook-extensions/archive/master.zip
+jupyter nbextension install https://github.com/Calysto/notebook-extensions/archive/master.zip
 
-$ jupyter nbextension enable calico-document-tools
+jupyter nbextension enable calico-document-tools
 ```
 After launching a new notebook server, you should now see additional toolbar buttons.
