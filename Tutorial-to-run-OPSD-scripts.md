@@ -18,7 +18,7 @@ You can also use git for retrieving older versions of data packages which is rec
     * `cd <Folder where you want to create it>`  (go into folder where repository should be)    
     * `git clone <name repository>` (insert SSH key you can find when clicking on the green "download or clone" button on github. (e.g [git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git](git@github.com:Open-Power-System-Data/datapackage_renewable_power_plants.git))     
     * `cd <name_of_repository>` (go into the repository you have just cloned)
-* The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* The most important git commands are summarized in this [git cheat sheet (PDF)](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
 ## Install required Python packages
 
