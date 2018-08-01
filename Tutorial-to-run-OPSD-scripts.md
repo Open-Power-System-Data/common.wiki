@@ -5,7 +5,7 @@
 ## Retrieve the scripts
 ### Option 1
 * On the [OPSD-site on github](https://github.com/Open-Power-System-Data) you can choose the datapackage you are interested in. Click on it.
-* Then you can see all files contained in the data package. Click on the green button on the top right ("Clown or download") to download all files to your computer.
+* Then you can see all files contained in the data package. Click on the green button on the top right ("Clone or download") to download all files to your computer.
 * You can download the package as as a ZIP file. Then you just have the latest version on your computer. 
    
 ### Option 2
@@ -64,7 +64,7 @@ or
 * Creating new Notebook: _Creating Notebook Failed [...] Errno 13_ 
 The link to open IPython Notebook (see the Anaconda folder in start menu) has to be copied to the folder that contains the notebook files (.ipynb).
 
-## Versioning of Data Package
+## Versioning of Data Packages
 * Versions of the Data Packages is organized by tags which are named with the date of the version. We do not use version names but version dates
 * On the respective Data Package page on GitHub, you can click on _branches_, there you can choose _tags_ 
 * There you have the choice between different dates
